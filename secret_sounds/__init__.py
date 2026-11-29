@@ -1,7 +1,7 @@
 bl_info = {
     "name": "Secret Sounds",
     "author": "orencloud",
-    "version": (1, 0, 1),
+    "version": (1, 0, 2),
     "blender": (4, 5, 0),
     "location": "Edit > Preferences > Add-ons",
     "description": "Customizable editing, selection and viewport sounds",
